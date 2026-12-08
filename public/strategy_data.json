@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T01:26:16.195497+10:30",
+  "generatedAt": "2026-12-09T02:28:23.768164+10:30",
   "meta": {
     "strategy": "SNAS Bear Trader - selective cash-default bear rotation, sibling to LNAS-SNAS",
     "relationToLnasSnas": "Shares LNAS-SNAS's GMMA feature set (on ^NDX/^IXIC) and from-scratch weighted k-NN classifier. LNAS-SNAS is always invested (LNAS or SNAS, long-biased default). This model defaults to a cash-like safe asset and only enters SNAS when every one of 8 independent bearish conditions agree, including a precondition that price recently traded near a 5-year high before rolling over. LNAS-SNAS is never traded here.",
@@ -48,7 +48,7 @@
   },
   "liveSignal": {
     "asOfSessionDate": "2026-12-08",
-    "asOfTimestamp": "2026-12-09T01:26:16.195497+10:30",
+    "asOfTimestamp": "2026-12-09T02:28:23.768164+10:30",
     "rawPrediction": "FLAT",
     "recommendedAsset": "SAFE",
     "action": "CASH",
@@ -59,15 +59,15 @@
     "gate": {
       "trendBreakdown": {
         "pass": true,
-        "detail": "close 26740.1 vs MA20 27030.0 vs MA50 28549.1"
+        "detail": "close 26507.8 vs MA20 27018.4 vs MA50 28544.4"
       },
       "trendAlignment": {
         "pass": true,
-        "detail": "GMMA center gap -3.38% <= -0.25%"
+        "detail": "GMMA center gap -3.55% <= -0.25%"
       },
       "relativeStrength": {
         "pass": true,
-        "detail": "20d -4.18% / 60d -8.20% both negative"
+        "detail": "20d -5.02% / 60d -8.99% both negative"
       },
       "liquidity": {
         "pass": false,
@@ -75,11 +75,11 @@
       },
       "pullbackNotExtended": {
         "pass": true,
-        "detail": "|price vs short group| 0.59% <= 2.5%"
+        "detail": "|price vs short group| 1.24% <= 2.5%"
       },
       "volatilitySpike": {
         "pass": false,
-        "detail": "realized/baseline vol ratio 0.86 > 1.5 while below MA50"
+        "detail": "realized/baseline vol ratio 0.85 > 1.5 while below MA50"
       },
       "overboughtPrecondition": {
         "pass": true,
@@ -87,7 +87,7 @@
       },
       "knnConfidence": {
         "pass": false,
-        "detail": "k-NN raw=UP confidence=0.70 >= 0.6"
+        "detail": "k-NN raw=FLAT confidence=0.45 >= 0.6"
       }
     },
     "lastPrices": {
@@ -49915,15 +49915,15 @@
         "gate": {
           "trendBreakdown": {
             "pass": true,
-            "detail": "close 26740.1 vs MA20 27030.0 vs MA50 28549.1"
+            "detail": "close 26507.8 vs MA20 27018.4 vs MA50 28544.4"
           },
           "trendAlignment": {
             "pass": true,
-            "detail": "GMMA center gap -3.38% <= -0.25%"
+            "detail": "GMMA center gap -3.55% <= -0.25%"
           },
           "relativeStrength": {
             "pass": true,
-            "detail": "20d -4.18% / 60d -8.20% both negative"
+            "detail": "20d -5.02% / 60d -8.99% both negative"
           },
           "liquidity": {
             "pass": false,
@@ -49931,11 +49931,11 @@
           },
           "pullbackNotExtended": {
             "pass": true,
-            "detail": "|price vs short group| 0.59% <= 2.5%"
+            "detail": "|price vs short group| 1.24% <= 2.5%"
           },
           "volatilitySpike": {
             "pass": false,
-            "detail": "realized/baseline vol ratio 0.86 > 1.5 while below MA50"
+            "detail": "realized/baseline vol ratio 0.85 > 1.5 while below MA50"
           },
           "overboughtPrecondition": {
             "pass": true,
@@ -49943,7 +49943,7 @@
           },
           "knnConfidence": {
             "pass": false,
-            "detail": "k-NN raw=UP confidence=0.70 >= 0.6"
+            "detail": "k-NN raw=FLAT confidence=0.45 >= 0.6"
           }
         },
         "snasPrice": -467.4175,
@@ -49958,7 +49958,7 @@
     "buyHoldLnasMaxDrawdownPct": -64.64,
     "beatBuyHoldLnas": true,
     "avoidedDrawdownVsLnasPct": 53.7,
-    "buyHoldNdxReturnPct": 97.99,
+    "buyHoldNdxReturnPct": 96.27,
     "beatBuyHoldNdx": false
   },
   "chartSeries": [
@@ -55478,7 +55478,7 @@
         "buyHoldLnasMaxDrawdownPct": -20.61,
         "beatBuyHoldLnas": true,
         "avoidedDrawdownVsLnasPct": 11.55,
-        "buyHoldNdxReturnPct": -3.61,
+        "buyHoldNdxReturnPct": -4.44,
         "beatBuyHoldNdx": false
       }
     ],
@@ -55496,7 +55496,7 @@
       "meanBuyHoldLnasReturnPct": -4.48,
       "windowsBeatingBuyHoldLnas": 3,
       "meanAvoidedDrawdownVsLnasPct": 41.52,
-      "meanBuyHoldNdxReturnPct": 15.07,
+      "meanBuyHoldNdxReturnPct": 14.9,
       "windowsBeatingBuyHoldNdx": 0
     }
   }
