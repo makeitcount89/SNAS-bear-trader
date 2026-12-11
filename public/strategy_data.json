@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T06:39:27.679872+10:30",
+  "generatedAt": "2026-12-12T07:58:37.959123+10:30",
   "meta": {
     "strategy": "SNAS Bear Trader - selective cash-default bear rotation, sibling to LNAS-SNAS",
     "relationToLnasSnas": "Shares LNAS-SNAS's GMMA feature set (on ^NDX/^IXIC) and from-scratch weighted k-NN classifier. LNAS-SNAS is always invested (LNAS or SNAS, long-biased default). This model defaults to a cash-like safe asset and only enters SNAS when every one of 8 independent bearish conditions agree, including a precondition that price recently traded near a 5-year high before rolling over. LNAS-SNAS is never traded here.",
@@ -48,7 +48,7 @@
   },
   "liveSignal": {
     "asOfSessionDate": "2026-12-11",
-    "asOfTimestamp": "2026-12-12T06:39:27.679872+10:30",
+    "asOfTimestamp": "2026-12-12T07:58:37.959123+10:30",
     "rawPrediction": "FLAT",
     "recommendedAsset": "SAFE",
     "action": "CASH",
@@ -59,15 +59,15 @@
     "gate": {
       "trendBreakdown": {
         "pass": true,
-        "detail": "close 26291.9 vs MA20 26763.6 vs MA50 28305.6"
+        "detail": "close 26312.8 vs MA20 26764.6 vs MA50 28306.0"
       },
       "trendAlignment": {
         "pass": true,
-        "detail": "GMMA center gap -3.81% <= -0.25%"
+        "detail": "GMMA center gap -3.79% <= -0.25%"
       },
       "relativeStrength": {
         "pass": true,
-        "detail": "20d -7.06% / 60d -10.71% both negative"
+        "detail": "20d -6.99% / 60d -10.64% both negative"
       },
       "liquidity": {
         "pass": true,
@@ -75,7 +75,7 @@
       },
       "pullbackNotExtended": {
         "pass": true,
-        "detail": "|price vs short group| 1.12% <= 2.5%"
+        "detail": "|price vs short group| 1.06% <= 2.5%"
       },
       "volatilitySpike": {
         "pass": false,
@@ -87,7 +87,7 @@
       },
       "knnConfidence": {
         "pass": false,
-        "detail": "k-NN raw=DOWN confidence=0.52 >= 0.6"
+        "detail": "k-NN raw=DOWN confidence=0.55 >= 0.6"
       }
     },
     "lastPrices": {
@@ -50056,15 +50056,15 @@
         "gate": {
           "trendBreakdown": {
             "pass": true,
-            "detail": "close 26291.9 vs MA20 26763.6 vs MA50 28305.6"
+            "detail": "close 26312.8 vs MA20 26764.6 vs MA50 28306.0"
           },
           "trendAlignment": {
             "pass": true,
-            "detail": "GMMA center gap -3.81% <= -0.25%"
+            "detail": "GMMA center gap -3.79% <= -0.25%"
           },
           "relativeStrength": {
             "pass": true,
-            "detail": "20d -7.06% / 60d -10.71% both negative"
+            "detail": "20d -6.99% / 60d -10.64% both negative"
           },
           "liquidity": {
             "pass": true,
@@ -50072,7 +50072,7 @@
           },
           "pullbackNotExtended": {
             "pass": true,
-            "detail": "|price vs short group| 1.12% <= 2.5%"
+            "detail": "|price vs short group| 1.06% <= 2.5%"
           },
           "volatilitySpike": {
             "pass": false,
@@ -50084,7 +50084,7 @@
           },
           "knnConfidence": {
             "pass": false,
-            "detail": "k-NN raw=DOWN confidence=0.52 >= 0.6"
+            "detail": "k-NN raw=DOWN confidence=0.55 >= 0.6"
           }
         },
         "snasPrice": -505.0716,
@@ -50099,7 +50099,7 @@
     "buyHoldLnasMaxDrawdownPct": -64.64,
     "beatBuyHoldLnas": true,
     "avoidedDrawdownVsLnasPct": 53.7,
-    "buyHoldNdxReturnPct": 94.67,
+    "buyHoldNdxReturnPct": 94.82,
     "beatBuyHoldNdx": false
   },
   "chartSeries": [
@@ -55634,7 +55634,7 @@
         "buyHoldLnasMaxDrawdownPct": -20.99,
         "beatBuyHoldLnas": true,
         "avoidedDrawdownVsLnasPct": 11.93,
-        "buyHoldNdxReturnPct": -5.22,
+        "buyHoldNdxReturnPct": -5.15,
         "beatBuyHoldNdx": false
       }
     ],
@@ -55652,7 +55652,7 @@
       "meanBuyHoldLnasReturnPct": -5.82,
       "windowsBeatingBuyHoldLnas": 3,
       "meanAvoidedDrawdownVsLnasPct": 41.6,
-      "meanBuyHoldNdxReturnPct": 14.74,
+      "meanBuyHoldNdxReturnPct": 14.76,
       "windowsBeatingBuyHoldNdx": 0
     }
   }
