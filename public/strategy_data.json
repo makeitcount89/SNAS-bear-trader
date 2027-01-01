@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T23:37:10.155861+10:30",
+  "generatedAt": "2027-01-01T22:22:54.582598+10:30",
   "meta": {
     "strategy": "SNAS Bear Trader - selective cash-default bear rotation, sibling to LNAS-SNAS",
     "relationToLnasSnas": "Shares LNAS-SNAS's GMMA feature set (on ^NDX/^IXIC) and from-scratch weighted k-NN classifier. LNAS-SNAS is always invested (LNAS or SNAS, long-biased default). This model defaults to a cash-like safe asset and only enters SNAS when every one of 8 independent bearish conditions agree, including a precondition that price recently traded near a 5-year high before rolling over. LNAS-SNAS is never traded here.",
@@ -47,39 +47,39 @@
     "splitHandling": "Split ratios are pulled live via yfinance Ticker.splits; no hardcoded table is required."
   },
   "liveSignal": {
-    "asOfSessionDate": "2026-12-24",
-    "asOfTimestamp": "2026-12-29T23:37:10.155861+10:30",
+    "asOfSessionDate": "2026-12-31",
+    "asOfTimestamp": "2027-01-01T22:22:54.582598+10:30",
     "rawPrediction": "FLAT",
     "recommendedAsset": "SAFE",
     "action": "CASH",
     "currentlyHolding": "SAFE",
     "confidence": 0.0,
-    "sessionsSinceLastExit": 20,
+    "sessionsSinceLastExit": 23,
     "cooldownActive": false,
     "gate": {
       "trendBreakdown": {
         "pass": false,
-        "detail": "close 28003.5 vs MA20 26997.1 vs MA50 27654.0"
+        "detail": "close 27264.4 vs MA20 27087.9 vs MA50 27501.1"
       },
       "trendAlignment": {
-        "pass": false,
-        "detail": "GMMA center gap -0.15% <= -0.25%"
+        "pass": true,
+        "detail": "GMMA center gap -0.26% <= -0.25%"
       },
       "relativeStrength": {
-        "pass": false,
-        "detail": "20d 7.51% / 60d -7.91% both negative"
+        "pass": true,
+        "detail": "20d -0.38% / 60d -12.68% both negative"
       },
       "liquidity": {
         "pass": false,
-        "detail": "SNAS volume ratio 0.48 >= 0.8"
+        "detail": "SNAS volume ratio 0.33 >= 0.8"
       },
       "pullbackNotExtended": {
         "pass": true,
-        "detail": "|price vs short group| 1.89% <= 2.5%"
+        "detail": "|price vs short group| 0.76% <= 2.5%"
       },
       "volatilitySpike": {
         "pass": false,
-        "detail": "realized/baseline vol ratio 0.82 > 1.5 while below MA50"
+        "detail": "realized/baseline vol ratio 0.79 > 1.5 while below MA50"
       },
       "overboughtPrecondition": {
         "pass": true,
@@ -87,24 +87,24 @@
       },
       "knnConfidence": {
         "pass": false,
-        "detail": "k-NN raw=FLAT confidence=0.39 >= 0.6"
+        "detail": "k-NN raw=UP confidence=0.67 >= 0.6"
       }
     },
     "lastPrices": {
-      "SNAS": -417.0914,
-      "SAFE": 50.24,
-      "LNAS": 9.3599
+      "SNAS": -430.4876,
+      "SAFE": 50.29,
+      "LNAS": 9.0874
     },
-    "trainingSamples": 2475
+    "trainingSamples": 2477
   },
   "portfolio": {
     "initialCapital": 500.0,
-    "currentValue": 451.28,
-    "totalReturnPct": -9.74,
+    "currentValue": 451.64,
+    "totalReturnPct": -9.67,
     "totalTrades": 6,
     "wins": 4,
     "losses": 2,
-    "cashSessions": 1066,
+    "cashSessions": 1069,
     "winRatePct": 66.67,
     "maxDrawdownPct": -10.94,
     "sharpeRatio": -0.24,
@@ -121,15 +121,15 @@
         "losses": 2,
         "winRatePct": 66.67,
         "dollarPnl": -51.43,
-        "contributionPct": 105.55
+        "contributionPct": 106.33
       },
       "SAFE": {
-        "trades": 1066,
+        "trades": 1069,
         "wins": 0,
         "losses": 0,
         "winRatePct": 0.0,
-        "dollarPnl": 2.7,
-        "contributionPct": -5.55
+        "dollarPnl": 3.06,
+        "contributionPct": -6.33
       }
     },
     "ledger": [
@@ -405,7 +405,7 @@
           },
           "knnConfidence": {
             "pass": false,
-            "detail": "k-NN raw=FLAT confidence=0.71 >= 0.6"
+            "detail": "k-NN raw=UP confidence=0.38 >= 0.6"
           }
         },
         "snasPrice": 80.0,
@@ -7126,7 +7126,7 @@
           },
           "knnConfidence": {
             "pass": false,
-            "detail": "k-NN raw=FLAT confidence=0.38 >= 0.6"
+            "detail": "k-NN raw=FLAT confidence=0.39 >= 0.6"
           }
         },
         "snasPrice": 74.6,
@@ -11826,7 +11826,7 @@
           },
           "knnConfidence": {
             "pass": true,
-            "detail": "k-NN raw=DOWN confidence=0.60 >= 0.6"
+            "detail": "k-NN raw=DOWN confidence=0.61 >= 0.6"
           }
         },
         "snasPrice": 52.2,
@@ -12202,7 +12202,7 @@
           },
           "knnConfidence": {
             "pass": false,
-            "detail": "k-NN raw=FLAT confidence=0.66 >= 0.6"
+            "detail": "k-NN raw=FLAT confidence=0.65 >= 0.6"
           }
         },
         "snasPrice": 48.0,
@@ -12390,7 +12390,7 @@
           },
           "knnConfidence": {
             "pass": false,
-            "detail": "k-NN raw=FLAT confidence=0.61 >= 0.6"
+            "detail": "k-NN raw=FLAT confidence=0.60 >= 0.6"
           }
         },
         "snasPrice": 49.2,
@@ -13941,7 +13941,7 @@
           },
           "knnConfidence": {
             "pass": false,
-            "detail": "k-NN raw=FLAT confidence=0.54 >= 0.6"
+            "detail": "k-NN raw=FLAT confidence=0.53 >= 0.6"
           }
         },
         "snasPrice": 58.8,
@@ -15727,7 +15727,7 @@
           },
           "knnConfidence": {
             "pass": false,
-            "detail": "k-NN raw=UP confidence=0.38 >= 0.6"
+            "detail": "k-NN raw=UP confidence=0.39 >= 0.6"
           }
         },
         "snasPrice": 39.6,
@@ -19064,7 +19064,7 @@
           },
           "knnConfidence": {
             "pass": false,
-            "detail": "k-NN raw=UP confidence=0.69 >= 0.6"
+            "detail": "k-NN raw=UP confidence=0.66 >= 0.6"
           }
         },
         "snasPrice": 33.9,
@@ -20803,7 +20803,7 @@
           },
           "knnConfidence": {
             "pass": false,
-            "detail": "k-NN raw=FLAT confidence=0.87 >= 0.6"
+            "detail": "k-NN raw=FLAT confidence=0.88 >= 0.6"
           }
         },
         "snasPrice": 32.2,
@@ -23528,8 +23528,8 @@
             "detail": "traded within -8.0% of its 5y high within the last 60 sessions"
           },
           "knnConfidence": {
-            "pass": true,
-            "detail": "k-NN raw=DOWN confidence=0.71 >= 0.6"
+            "pass": false,
+            "detail": "k-NN raw=DOWN confidence=0.48 >= 0.6"
           }
         },
         "snasPrice": 28.4,
@@ -24704,7 +24704,7 @@
           },
           "knnConfidence": {
             "pass": false,
-            "detail": "k-NN raw=UP confidence=0.68 >= 0.6"
+            "detail": "k-NN raw=FLAT confidence=0.61 >= 0.6"
           }
         },
         "snasPrice": 27.9,
@@ -24986,7 +24986,7 @@
           },
           "knnConfidence": {
             "pass": false,
-            "detail": "k-NN raw=UP confidence=0.38 >= 0.6"
+            "detail": "k-NN raw=UP confidence=0.37 >= 0.6"
           }
         },
         "snasPrice": 26.0,
@@ -25174,7 +25174,7 @@
           },
           "knnConfidence": {
             "pass": true,
-            "detail": "k-NN raw=DOWN confidence=0.74 >= 0.6"
+            "detail": "k-NN raw=DOWN confidence=0.80 >= 0.6"
           }
         },
         "snasPrice": 26.2,
@@ -25221,7 +25221,7 @@
           },
           "knnConfidence": {
             "pass": false,
-            "detail": "k-NN raw=FLAT confidence=0.78 >= 0.6"
+            "detail": "k-NN raw=UP confidence=0.38 >= 0.6"
           }
         },
         "snasPrice": 26.5,
@@ -25268,7 +25268,7 @@
           },
           "knnConfidence": {
             "pass": false,
-            "detail": "k-NN raw=FLAT confidence=0.79 >= 0.6"
+            "detail": "k-NN raw=FLAT confidence=1.00 >= 0.6"
           }
         },
         "snasPrice": 26.3,
@@ -25503,7 +25503,7 @@
           },
           "knnConfidence": {
             "pass": false,
-            "detail": "k-NN raw=FLAT confidence=0.74 >= 0.6"
+            "detail": "k-NN raw=FLAT confidence=0.73 >= 0.6"
           }
         },
         "snasPrice": 26.3,
@@ -25644,7 +25644,7 @@
           },
           "knnConfidence": {
             "pass": false,
-            "detail": "k-NN raw=UP confidence=0.48 >= 0.6"
+            "detail": "k-NN raw=UP confidence=0.49 >= 0.6"
           }
         },
         "snasPrice": 25.3,
@@ -25832,7 +25832,7 @@
           },
           "knnConfidence": {
             "pass": false,
-            "detail": "k-NN raw=FLAT confidence=0.64 >= 0.6"
+            "detail": "k-NN raw=FLAT confidence=0.63 >= 0.6"
           }
         },
         "snasPrice": 27.0,
@@ -26302,7 +26302,7 @@
           },
           "knnConfidence": {
             "pass": false,
-            "detail": "k-NN raw=DOWN confidence=0.51 >= 0.6"
+            "detail": "k-NN raw=DOWN confidence=0.57 >= 0.6"
           }
         },
         "snasPrice": -9249.7375,
@@ -26349,7 +26349,7 @@
           },
           "knnConfidence": {
             "pass": false,
-            "detail": "k-NN raw=FLAT confidence=0.75 >= 0.6"
+            "detail": "k-NN raw=FLAT confidence=0.74 >= 0.6"
           }
         },
         "snasPrice": -9153.1538,
@@ -27477,7 +27477,7 @@
           },
           "knnConfidence": {
             "pass": false,
-            "detail": "k-NN raw=FLAT confidence=0.65 >= 0.6"
+            "detail": "k-NN raw=FLAT confidence=0.66 >= 0.6"
           }
         },
         "snasPrice": -798.701,
@@ -27524,7 +27524,7 @@
           },
           "knnConfidence": {
             "pass": false,
-            "detail": "k-NN raw=UP confidence=0.87 >= 0.6"
+            "detail": "k-NN raw=UP confidence=0.88 >= 0.6"
           }
         },
         "snasPrice": -823.6831,
@@ -28041,7 +28041,7 @@
           },
           "knnConfidence": {
             "pass": false,
-            "detail": "k-NN raw=FLAT confidence=0.65 >= 0.6"
+            "detail": "k-NN raw=FLAT confidence=0.67 >= 0.6"
           }
         },
         "snasPrice": -845.0445,
@@ -28840,7 +28840,7 @@
           },
           "knnConfidence": {
             "pass": false,
-            "detail": "k-NN raw=DOWN confidence=0.51 >= 0.6"
+            "detail": "k-NN raw=DOWN confidence=0.50 >= 0.6"
           }
         },
         "snasPrice": -803.7699,
@@ -32271,7 +32271,7 @@
           },
           "knnConfidence": {
             "pass": false,
-            "detail": "k-NN raw=UP confidence=0.60 >= 0.6"
+            "detail": "k-NN raw=UP confidence=0.59 >= 0.6"
           }
         },
         "snasPrice": -845.4066,
@@ -35420,7 +35420,7 @@
           },
           "knnConfidence": {
             "pass": true,
-            "detail": "k-NN raw=DOWN confidence=0.79 >= 0.6"
+            "detail": "k-NN raw=DOWN confidence=0.78 >= 0.6"
           }
         },
         "snasPrice": -652.4294,
@@ -37347,7 +37347,7 @@
           },
           "knnConfidence": {
             "pass": true,
-            "detail": "k-NN raw=DOWN confidence=0.70 >= 0.6"
+            "detail": "k-NN raw=DOWN confidence=0.71 >= 0.6"
           }
         },
         "snasPrice": -553.9495,
@@ -38287,7 +38287,7 @@
           },
           "knnConfidence": {
             "pass": false,
-            "detail": "k-NN raw=UP confidence=0.67 >= 0.6"
+            "detail": "k-NN raw=UP confidence=0.66 >= 0.6"
           }
         },
         "snasPrice": -550.3289,
@@ -47687,7 +47687,7 @@
           },
           "knnConfidence": {
             "pass": false,
-            "detail": "k-NN raw=FLAT confidence=0.72 >= 0.6"
+            "detail": "k-NN raw=FLAT confidence=0.67 >= 0.6"
           }
         },
         "snasPrice": -357.3517,
@@ -49144,7 +49144,7 @@
           },
           "knnConfidence": {
             "pass": false,
-            "detail": "k-NN raw=UP confidence=0.62 >= 0.6"
+            "detail": "k-NN raw=FLAT confidence=0.68 >= 0.6"
           }
         },
         "snasPrice": -422.5223,
@@ -50516,13 +50516,154 @@
         "portfolioValueBefore": 451.1,
         "portfolioValueAfter": 451.28,
         "cumulativeReturnPct": -9.7445
+      },
+      {
+        "date": "2026-12-29",
+        "asset": "SAFE",
+        "action": "CASH",
+        "rawPrediction": "FLAT",
+        "rawConfidence": 0.0,
+        "gate": {
+          "trendBreakdown": {
+            "pass": false,
+            "detail": "close 27755.8 vs MA20 27091.5 vs MA50 27585.1"
+          },
+          "trendAlignment": {
+            "pass": false,
+            "detail": "GMMA center gap 0.12% <= -0.25%"
+          },
+          "relativeStrength": {
+            "pass": false,
+            "detail": "20d 2.55% / 60d -9.91% both negative"
+          },
+          "liquidity": {
+            "pass": false,
+            "detail": "SNAS volume ratio 0.45 >= 0.8"
+          },
+          "pullbackNotExtended": {
+            "pass": true,
+            "detail": "|price vs short group| 0.61% <= 2.5%"
+          },
+          "volatilitySpike": {
+            "pass": false,
+            "detail": "realized/baseline vol ratio 0.79 > 1.5 while below MA50"
+          },
+          "overboughtPrecondition": {
+            "pass": true,
+            "detail": "traded within -8.0% of its 5y high within the last 60 sessions"
+          },
+          "knnConfidence": {
+            "pass": false,
+            "detail": "k-NN raw=FLAT confidence=0.74 >= 0.6"
+          }
+        },
+        "snasPrice": -417.0914,
+        "safePrice": 50.24,
+        "intervalReturnPct": -0.0199,
+        "portfolioValueBefore": 451.28,
+        "portfolioValueAfter": 451.19,
+        "cumulativeReturnPct": -9.7625
+      },
+      {
+        "date": "2026-12-30",
+        "asset": "SAFE",
+        "action": "CASH",
+        "rawPrediction": "FLAT",
+        "rawConfidence": 0.0,
+        "gate": {
+          "trendBreakdown": {
+            "pass": false,
+            "detail": "close 27555.2 vs MA20 27093.1 vs MA50 27545.6"
+          },
+          "trendAlignment": {
+            "pass": false,
+            "detail": "GMMA center gap 0.01% <= -0.25%"
+          },
+          "relativeStrength": {
+            "pass": false,
+            "detail": "20d 0.11% / 60d -11.33% both negative"
+          },
+          "liquidity": {
+            "pass": false,
+            "detail": "SNAS volume ratio 0.23 >= 0.8"
+          },
+          "pullbackNotExtended": {
+            "pass": true,
+            "detail": "|price vs short group| 0.02% <= 2.5%"
+          },
+          "volatilitySpike": {
+            "pass": false,
+            "detail": "realized/baseline vol ratio 0.79 > 1.5 while below MA50"
+          },
+          "overboughtPrecondition": {
+            "pass": true,
+            "detail": "traded within -8.0% of its 5y high within the last 60 sessions"
+          },
+          "knnConfidence": {
+            "pass": false,
+            "detail": "k-NN raw=UP confidence=0.68 >= 0.6"
+          }
+        },
+        "snasPrice": -422.5223,
+        "safePrice": 50.27,
+        "intervalReturnPct": 0.0597,
+        "portfolioValueBefore": 451.19,
+        "portfolioValueAfter": 451.46,
+        "cumulativeReturnPct": -9.7086
+      },
+      {
+        "date": "2026-12-31",
+        "asset": "SAFE",
+        "action": "CASH",
+        "rawPrediction": "FLAT",
+        "rawConfidence": 0.0,
+        "gate": {
+          "trendBreakdown": {
+            "pass": false,
+            "detail": "close 27264.4 vs MA20 27087.9 vs MA50 27501.1"
+          },
+          "trendAlignment": {
+            "pass": true,
+            "detail": "GMMA center gap -0.26% <= -0.25%"
+          },
+          "relativeStrength": {
+            "pass": true,
+            "detail": "20d -0.38% / 60d -12.68% both negative"
+          },
+          "liquidity": {
+            "pass": false,
+            "detail": "SNAS volume ratio 0.33 >= 0.8"
+          },
+          "pullbackNotExtended": {
+            "pass": true,
+            "detail": "|price vs short group| 0.76% <= 2.5%"
+          },
+          "volatilitySpike": {
+            "pass": false,
+            "detail": "realized/baseline vol ratio 0.79 > 1.5 while below MA50"
+          },
+          "overboughtPrecondition": {
+            "pass": true,
+            "detail": "traded within -8.0% of its 5y high within the last 60 sessions"
+          },
+          "knnConfidence": {
+            "pass": false,
+            "detail": "k-NN raw=UP confidence=0.67 >= 0.6"
+          }
+        },
+        "snasPrice": -430.4876,
+        "safePrice": 50.29,
+        "intervalReturnPct": 0.0398,
+        "portfolioValueBefore": 451.46,
+        "portfolioValueAfter": 451.64,
+        "cumulativeReturnPct": -9.6727
       }
     ],
-    "buyHoldLnasReturnPct": -13.23,
+    "buyHoldLnasReturnPct": -15.16,
     "buyHoldLnasMaxDrawdownPct": -64.64,
     "beatBuyHoldLnas": true,
     "avoidedDrawdownVsLnasPct": 53.7,
-    "buyHoldNdxReturnPct": 107.34,
+    "buyHoldNdxReturnPct": 101.87,
     "beatBuyHoldNdx": false
   },
   "chartSeries": [
@@ -55885,6 +56026,21 @@
       "date": "2026-12-24",
       "portfolioValue": 451.28,
       "cumulativeProfit": -48.72
+    },
+    {
+      "date": "2026-12-29",
+      "portfolioValue": 451.19,
+      "cumulativeProfit": -48.81
+    },
+    {
+      "date": "2026-12-30",
+      "portfolioValue": 451.46,
+      "cumulativeProfit": -48.54
+    },
+    {
+      "date": "2026-12-31",
+      "portfolioValue": 451.64,
+      "cumulativeProfit": -48.36
     }
   ],
   "validation": {
@@ -56062,17 +56218,17 @@
       },
       {
         "initialCapital": 500.0,
-        "currentValue": 470.35,
-        "totalReturnPct": -5.93,
+        "currentValue": 470.73,
+        "totalReturnPct": -5.85,
         "totalTrades": 2,
         "wins": 1,
         "losses": 1,
-        "cashSessions": 30,
+        "cashSessions": 33,
         "winRatePct": 50.0,
         "maxDrawdownPct": -9.06,
-        "sharpeRatio": -1.1,
+        "sharpeRatio": -1.04,
         "sortinoRatio": -0.42,
-        "calmarRatio": -1.99,
+        "calmarRatio": -1.81,
         "currentStreak": {
           "type": "L",
           "length": 1
@@ -56084,25 +56240,25 @@
             "losses": 1,
             "winRatePct": 50.0,
             "dollarPnl": -30.54,
-            "contributionPct": 103.01
+            "contributionPct": 104.33
           },
           "SAFE": {
-            "trades": 30,
+            "trades": 33,
             "wins": 0,
             "losses": 0,
             "winRatePct": 0.0,
-            "dollarPnl": 0.89,
-            "contributionPct": -3.01
+            "dollarPnl": 1.27,
+            "contributionPct": -4.33
           }
         },
         "windowIndex": 4,
         "startDate": "2026-11-10",
-        "endDate": "2026-12-24",
-        "buyHoldLnasReturnPct": -2.66,
+        "endDate": "2026-12-31",
+        "buyHoldLnasReturnPct": -4.82,
         "buyHoldLnasMaxDrawdownPct": -20.99,
         "beatBuyHoldLnas": false,
         "avoidedDrawdownVsLnasPct": 11.93,
-        "buyHoldNdxReturnPct": 0.95,
+        "buyHoldNdxReturnPct": -1.72,
         "beatBuyHoldNdx": false
       }
     ],
@@ -56110,17 +56266,17 @@
       "windowsEvaluated": 5,
       "meanWinRatePct": 62.5,
       "stdDevWinRatePct": 12.5,
-      "meanTotalReturnPct": -1.99,
-      "stdDevTotalReturnPct": 2.61,
+      "meanTotalReturnPct": -1.98,
+      "stdDevTotalReturnPct": 2.59,
       "meanTradesPerWindow": 1.2,
-      "meanCashSessionsPerWindow": 213.2,
-      "meanSharpeRatio": -0.26,
-      "stdDevSharpeRatio": 0.47,
+      "meanCashSessionsPerWindow": 213.8,
+      "meanSharpeRatio": -0.25,
+      "stdDevSharpeRatio": 0.44,
       "meanMaxDrawdownPct": -3.62,
-      "meanBuyHoldLnasReturnPct": -2.73,
+      "meanBuyHoldLnasReturnPct": -3.16,
       "windowsBeatingBuyHoldLnas": 2,
       "meanAvoidedDrawdownVsLnasPct": 41.6,
-      "meanBuyHoldNdxReturnPct": 15.98,
+      "meanBuyHoldNdxReturnPct": 15.44,
       "windowsBeatingBuyHoldNdx": 0
     }
   }
